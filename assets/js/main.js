@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded',()=>{
 
-const apiKey = '6210952d3e9d6d7b6055b61e1d8a6d83';
+const apiKey = '';
 
 const cityInput = document.getElementById("city-input");
 const searchBtn = document.getElementById("search-btn");
